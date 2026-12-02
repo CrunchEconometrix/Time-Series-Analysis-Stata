@@ -1,18 +1,24 @@
-Time Series Analysis in Stata
+# Time Series Analysis in Stata
+
 This repository accompanies the CrunchEconometrix Time Series Analysis video series.
 
-Contents
-EngeeTimeSeries.xlsx
-EngeeTimeSeriesAnalysis.do
-Topics Covered
-Time-series plots
-Descriptive statistics
-Correlation analysis
-Augmented Dickey-Fuller (ADF) tests
-Lag-length selection (VARSOC)
-Johansen cointegration tests
-Vector Error Correction Models (VECM)
-Granger causality tests
-Diagnostic tests
-YouTube Channel
+## Contents
+
+- EngeeTimeSeries.xlsx
+- EngeeTimeSeriesAnalysis.do
+
+## Topics Covered
+
+1. Time-series plots
+2. Descriptive statistics
+3. Correlation analysis
+4. Augmented Dickey-Fuller (ADF) tests
+5. Lag-length selection (VARSOC)
+6. Johansen cointegration tests
+7. Vector Error Correction Models (VECM)
+8. Granger causality tests
+9. Diagnostic tests
+
+## YouTube Channel
+
 CrunchEconometrix
